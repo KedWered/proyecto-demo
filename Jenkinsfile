@@ -1,5 +1,8 @@
 pipeline {
   agent any
+  environment {
+    PATH = "C:\\Users\\kevin\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
+  }
   stages {
     stage('Clonar') {
       steps { git branch: 'main', url: 'https://github.com/KedWered/proyecto-demo.git' }
